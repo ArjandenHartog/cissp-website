@@ -42,7 +42,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             {ready && (
               <div className="flex lg:hidden items-center gap-1.5 min-w-0">
                 <Progress value={progressPct} className="h-1.5 w-12 sm:w-20" />
-                <span className="text-[10px] sm:text-xs text-muted-foreground font-mono">{progressPct}%</span>
+                <span className="text-[12px] sm:text-xs text-muted-foreground font-mono">{progressPct}%</span>
               </div>
             )}
             {ready && (
@@ -84,15 +84,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <footer className="border-t border-border/60 py-6 pb-[calc(1.5rem+env(safe-area-inset-bottom,0px)+4rem)] md:pb-6 text-center text-xs text-muted-foreground">
         <div className="mx-auto max-w-6xl px-4 flex flex-wrap items-center justify-center gap-2">
           <span>CISSP Leerplatform</span>
-          <Badge variant="secondary" className="font-mono text-[10px]">
+          <Badge variant="secondary" className="font-mono text-[12px]">
             400 terms
           </Badge>
           {ready && (
-            <Badge variant="outline" className="font-mono text-[10px]">
+            <Badge variant="outline" className="font-mono text-[12px]">
               {knownCount}/400 {language === "nl" ? "geleerd" : "learned"}
             </Badge>
           )}
           <StatusIndicator />
+          <a className="inline-block px-2 py-1 underline underline-offset-4" href="/privacy">Privacy</a>
         </div>
       </footer>
     </div>

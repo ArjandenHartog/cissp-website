@@ -53,11 +53,11 @@ export default async function LearnPage({ params }: Props) {
             </p>
           )}
           <div className="flex flex-wrap items-center gap-2">
-            <Badge variant="secondary" className="font-mono text-[10px] capitalize">
+            <Badge variant="secondary" className="font-mono text-[12px] capitalize">
               {page.category}
             </Badge>
             {page.domainId && (
-              <Badge variant="outline" className="font-mono text-[10px]">
+              <Badge variant="outline" className="font-mono text-[12px]">
                 D{page.domainId}
               </Badge>
             )}

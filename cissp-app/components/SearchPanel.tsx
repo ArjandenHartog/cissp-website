@@ -136,11 +136,11 @@ const TermCard = memo(function TermCard({
         <div className="space-y-1 min-w-0">
           <div className="flex flex-wrap items-center gap-2">
             <span className="font-mono text-xs text-muted-foreground">#{term.id}</span>
-            <Badge variant="secondary" className="text-[10px] font-mono">
+            <Badge variant="secondary" className="text-[12px] font-mono">
               D{term.domain}
             </Badge>
             {isKnown && (
-              <Badge variant="outline" className="text-[10px] text-success border-success/30">
+              <Badge variant="outline" className="text-[12px] text-success border-success/30">
                 ✓
               </Badge>
             )}

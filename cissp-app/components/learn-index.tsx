@@ -75,7 +75,7 @@ export function LearnIndex({ pages, compact }: LearnIndexProps) {
               <h2 className="text-sm font-medium text-muted-foreground uppercase tracking-wider">
                 {categoryLabel[cat][language]}
               </h2>
-              <Badge variant="secondary" className="font-mono text-[10px]">
+              <Badge variant="secondary" className="font-mono text-[12px]">
                 {items.length}
               </Badge>
             </div>
@@ -86,11 +86,11 @@ export function LearnIndex({ pages, compact }: LearnIndexProps) {
                     <CardHeader className="p-4">
                       <div className="flex items-center gap-2 mb-1">
                         {page.domainId && (
-                          <Badge variant="outline" className="font-mono text-[10px]">
+                          <Badge variant="outline" className="font-mono text-[12px]">
                             D{page.domainId}
                           </Badge>
                         )}
-                        <Badge variant="secondary" className="text-[10px]">
+                        <Badge variant="secondary" className="text-[12px]">
                           {categoryLabel[page.category][language]}
                         </Badge>
                       </div>

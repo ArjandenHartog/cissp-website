@@ -73,7 +73,7 @@ function NavMarkup({
         key={item.href}
         href={item.href}
         className={cn(
-          "flex flex-1 flex-col items-center justify-center gap-0.5 py-2 px-0.5 text-[10px] font-medium transition-colors min-w-0",
+          "flex flex-1 flex-col items-center justify-center gap-0.5 py-2 px-0.5 text-[12px] font-medium transition-colors min-w-0",
           active ? "text-foreground" : "text-muted-foreground",
         )}
       >

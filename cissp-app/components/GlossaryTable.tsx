@@ -137,7 +137,7 @@ export function GlossaryTable({ domainFilter }: GlossaryTableProps) {
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-1.5 mb-1">
                           <span className="font-mono text-xs text-muted-foreground">#{term.id}</span>
-                          <Badge variant="secondary" className="font-mono text-[10px]">
+                          <Badge variant="secondary" className="font-mono text-[12px]">
                             D{term.domain}
                           </Badge>
                           {favoriteSet.has(term.id) && (
@@ -150,7 +150,7 @@ export function GlossaryTable({ domainFilter }: GlossaryTableProps) {
                     <p className="text-sm text-muted-foreground leading-relaxed">
                       {getTermDefinition(term, language)}
                     </p>
-                    <p className="text-[10px] text-muted-foreground">
+                    <p className="text-[12px] text-muted-foreground">
                       {getDomainLabel(term, language)}
                     </p>
                   </div>
@@ -169,10 +169,10 @@ export function GlossaryTable({ domainFilter }: GlossaryTableProps) {
                     {getTermDefinition(term, language)}
                   </p>
                   <div className="hidden md:block">
-                    <Badge variant="secondary" className="font-mono text-[10px]">
+                    <Badge variant="secondary" className="font-mono text-[12px]">
                       D{term.domain}
                     </Badge>
-                    <p className="text-[10px] text-muted-foreground mt-1">
+                    <p className="text-[12px] text-muted-foreground mt-1">
                       {getDomainLabel(term, language)}
                     </p>
                   </div>

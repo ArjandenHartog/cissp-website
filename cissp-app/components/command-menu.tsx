@@ -150,7 +150,7 @@ export function CommandMenuProvider({ children }: { children: React.ReactNode })
                   <BookOpen className="size-3.5" />
                   <span className="font-medium">{getLearnPageTitle(page, language)}</span>
                   {page.domainId && (
-                    <Badge variant="secondary" className="ml-auto font-mono text-[10px]">
+                    <Badge variant="secondary" className="ml-auto font-mono text-[12px]">
                       D{page.domainId}
                     </Badge>
                   )}
@@ -213,7 +213,7 @@ export function CommandTrigger() {
       >
         <Search className="size-3.5" />
         <span>{language === "nl" ? "Zoeken…" : "Search…"}</span>
-        <kbd className="pointer-events-none ml-2 hidden h-5 select-none items-center gap-1 rounded border border-border bg-muted px-1.5 font-mono text-[10px] font-medium opacity-100 lg:flex">
+        <kbd className="pointer-events-none ml-2 hidden h-5 select-none items-center gap-1 rounded border border-border bg-muted px-1.5 font-mono text-[12px] font-medium opacity-100 lg:flex">
           ⌘K
         </kbd>
       </button>

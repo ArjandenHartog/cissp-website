@@ -6,7 +6,7 @@ import { CommandMenuProvider } from "@/components/command-menu";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
 import "./learn-content.css";
-import Script from "next/script";
+import { Insights } from "@infaris/insights/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -46,7 +46,8 @@ export default function RootLayout({
             </LanguageProvider>
           </ThemeProvider>
         </TooltipProvider>
-        <Script src="https://api.infaris.com/api/insights/script.js" data-api-key="ins_1656bcfa94888b2ad28465e3d3b9c6ee39a600c4464faf6b" />
+        {/* Cookieloze statistieken van Infaris: niets op het apparaat, uit bij Do Not Track. Zie /privacy. */}
+        <Insights apiKey="ins_1656bcfa94888b2ad28465e3d3b9c6ee39a600c4464faf6b" />
       </body>
     </html>
   );

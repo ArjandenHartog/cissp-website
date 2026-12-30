@@ -64,7 +64,7 @@ export default async function DomainPage({ params }: Props) {
                   <CardHeader className="p-4">
                     <div className="flex items-center gap-2 mb-1">
                       <BookOpen className="size-4 text-muted-foreground" />
-                      <Badge variant="secondary" className="text-[10px]">Domeinpagina</Badge>
+                      <Badge variant="secondary" className="text-[12px]">Domeinpagina</Badge>
                     </div>
                     <CardTitle className="text-sm">{teachingPage.title}</CardTitle>
                     <CardDescription className="text-xs line-clamp-2">
@@ -80,7 +80,7 @@ export default async function DomainPage({ params }: Props) {
                   <CardHeader className="p-4">
                     <div className="flex items-center gap-2 mb-1">
                       <Briefcase className="size-4 text-muted-foreground" />
-                      <Badge variant="outline" className="text-[10px]">Case</Badge>
+                      <Badge variant="outline" className="text-[12px]">Case</Badge>
                     </div>
                     <CardTitle className="text-sm">{getPageTitle(page, "nl")}</CardTitle>
                     <CardDescription className="text-xs line-clamp-2">

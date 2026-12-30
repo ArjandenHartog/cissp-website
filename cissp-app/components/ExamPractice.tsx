@@ -265,7 +265,7 @@ export function ExamPractice() {
     return (
       <div className="space-y-8">
         <section className="max-w-3xl space-y-4">
-          <Badge variant="secondary" className="font-mono text-[10px]">
+          <Badge variant="secondary" className="font-mono text-[12px]">
             {examQuestions.length} vragen · {GLOSSARY_QUESTION_COUNT} begrippen
           </Badge>
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">

@@ -196,7 +196,7 @@ export function FlipCards({ domainFilter }: FlipCardsProps) {
           <Badge variant="secondary" className="font-mono shrink-0">
             {index + 1}/{deck.length}
           </Badge>
-          <Badge variant="outline" className="font-mono text-success border-success/30 text-[10px] sm:text-xs">
+          <Badge variant="outline" className="font-mono text-success border-success/30 text-[12px] sm:text-xs">
             {knownCount} {t("learned", language)} · {deck.length}{" "}
             {language === "nl" ? "te oefenen" : "left"}
           </Badge>
@@ -226,7 +226,7 @@ export function FlipCards({ domainFilter }: FlipCardsProps) {
               isKnown && "border-success/40",
             )}
           >
-            <Badge variant="secondary" className="mb-3 sm:mb-4 font-mono text-[10px] max-w-[90%] truncate">
+            <Badge variant="secondary" className="mb-3 sm:mb-4 font-mono text-[12px] max-w-[90%] truncate">
               D{current.domain} · {domainLabel}
             </Badge>
             <p className="text-xs uppercase tracking-widest text-muted-foreground mb-2">
@@ -246,7 +246,7 @@ export function FlipCards({ domainFilter }: FlipCardsProps) {
             aria-hidden={!flipped}
             className="flip-face flip-back flex flex-col items-center justify-center rounded-xl border border-border bg-card p-5 sm:p-8 text-center shadow-sm"
           >
-            <Badge variant="outline" className="mb-3 sm:mb-4 font-mono text-[10px]">
+            <Badge variant="outline" className="mb-3 sm:mb-4 font-mono text-[12px]">
               #{current.id}
             </Badge>
             <p className="text-xs uppercase tracking-widest text-muted-foreground mb-2">

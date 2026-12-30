@@ -66,7 +66,7 @@ export default function HomePage() {
   return (
     <AppShell>
       <section className="mb-12 space-y-4">
-        <Badge variant="secondary" className="font-mono text-[10px]">
+        <Badge variant="secondary" className="font-mono text-[12px]">
           <Zap className="size-3 mr-1 inline" />
           {language === "nl" ? "400 begrippen · 8 domeinen" : "400 terms · 8 domains"}
         </Badge>
@@ -150,7 +150,7 @@ export default function HomePage() {
           <Link key={d.id} href={`/domains/${d.id}`}>
             <Card className="h-full transition-colors hover:border-foreground/20">
               <CardHeader className="p-4">
-                <Badge variant="secondary" className="w-fit font-mono text-[10px] mb-2">
+                <Badge variant="secondary" className="w-fit font-mono text-[12px] mb-2">
                   D{d.id}
                 </Badge>
                 <CardTitle className="text-sm leading-snug">

@@ -90,12 +90,12 @@ export function HardestTerms({ domainFilter, onPractice }: HardestTermsProps) {
                       <span className="font-medium">
                         {getTermLabel(term, language)}
                       </span>
-                      <Badge variant="secondary" className="font-mono text-[10px]">
+                      <Badge variant="secondary" className="font-mono text-[12px]">
                         D{term.domain}
                       </Badge>
                       <Badge
                         variant="outline"
-                        className="font-mono text-[10px] text-muted-foreground"
+                        className="font-mono text-[12px] text-muted-foreground"
                       >
                         {measured
                           ? `${t("fromResults", language)} · ${stat!.wrong}/${stat!.seen}`

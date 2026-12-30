@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
+    "@infaris/insights": "^0.1.1",
     "@tanstack/react-virtual": "^3.15.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
