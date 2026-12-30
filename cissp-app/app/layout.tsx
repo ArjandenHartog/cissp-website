@@ -19,6 +19,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://cissp.arjandenhartog.com"),
+  alternates: { canonical: "./" },
+  openGraph: { type: "website", locale: "nl_NL", url: "./" },
   title: "CISSP · 400 Begrippen",
   description:
     "Leer 400 CISSP-begrippen met snelle zoekfunctie, flashcards, quiz en voortgangstracking.",
